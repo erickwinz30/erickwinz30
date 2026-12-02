@@ -2,9 +2,9 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-erickwinz30.github.io-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://erickwinz30.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/erick-winata-b59581235) [![Email](https://img.shields.io/badge/Email-erickwinz1008%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:erickwinz1008@gmail.com)
 
-I am a **Full-Stack & AI Automation Engineer** and Information Systems graduate from [Universitas Dinamika](https://dinamika.ac.id/) (STIKOM Surabaya) based in **Surabaya, Indonesia**.
+**Applied AI Engineer | AI Automation & Production Systems**
 
-I specialize in backend architecture, AI automation pipelines, and scalable web applications: Go modular monoliths, multi-tenant RAG (PostgreSQL/pgvector), conversational AI (WhatsApp + Retell AI voice), Redis queues, and end-to-end web products with React, TypeScript, and Laravel.
+I’m based in **Surabaya, Indonesia**. I turn low-code automations into Go services that connect WhatsApp and voice AI with CRMs and external APIs. My work includes multi-tenant RAG with PostgreSQL and pgvector, Redis-backed background jobs, and dashboards built with React and TypeScript.
 
 ---
 
