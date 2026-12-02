@@ -18,38 +18,60 @@ I specialize in backend architecture, AI automation pipelines, and scalable web 
 
 ---
 
-## 💻 Tech Stack
+## Selected Projects
 
-**Languages** ![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![SQL](https://img.shields.io/badge/sql-%23003B57.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![Things I've Built — Selected Projects](assets/project-gallery/banner.webp)
 
-**AI & Automation** ![OpenAI](https://img.shields.io/badge/OpenAI-%23412991.svg?style=for-the-badge&logo=openai&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-%23EA4B71.svg?style=for-the-badge&logo=n8n&logoColor=white) ![pgvector](https://img.shields.io/badge/pgvector-PostgreSQL-blue?style=for-the-badge&logo=postgresql&logoColor=white) ![WhatsApp API](https://img.shields.io/badge/WhatsApp%20API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
+### QR Attendance App
 
-**Backend & Data** ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+*From scan to check-in.*
 
-**Frontend & DevOps** ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![QR Attendance App attendance history summary showing 6 present, 1 late, 0 absent, and 6 total employees](assets/project-gallery/attendance-history.webp)
 
----
+Scan QR codes, record attendance, and review attendance history.
 
-## 🌐 Connect with Me
+`Go` · `PostgreSQL` · `React` · `TypeScript`
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-erickwinz30.github.io-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://erickwinz30.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/erick-winata-b59581235) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/erickwinz30) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok&logoColor=white)](https://tiktok.com/@erickwinz30)
+[Backend](https://github.com/erickwinz30/attendance-app-backend) · [Frontend](https://github.com/erickwinz30/attendance-app-frontend)
 
----
+### n8n RAG Chatbot
 
-## 📊 GitHub Stats
+<img src="assets/project-gallery/rag-workflow.webp" alt="Workflow diagram: PDFs indexed into Supabase to generate grounded answers" width="480">
 
-<p align="left">
-  <img src="https://github-readme-stats-pied-six-34.vercel.app/api?username=erickwinz30&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="erickwinz30" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=erickwinz30&theme=dark&hide_border=false" alt="erickwinz30" />
-</p>
-<p align="left">
-  <img src="https://github-readme-stats-pied-six-34.vercel.app/api/top-langs/?username=erickwinz30&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="erickwinz30" />
-</p>
+Index PDFs in Supabase, then retrieve relevant passages to answer questions about Lee Kuan Yew.
 
-### ✍️ Dev Quote
+`n8n` · `OpenAI` · `Supabase`
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+[Source code](https://github.com/erickwinz30/n8n-chatbot-project)
 
----
+### Computer Hardware Store
 
-[![](https://visitcount.itsvg.in/api?id=erickwinz30&icon=0&color=1)](https://visitcount.itsvg.in)
+<img src="assets/project-gallery/hardware-store.webp" alt="Computer Hardware Store mobile interface displaying Intel i7 12700K and Nvidia RTX 5090 product cards" width="480">
+
+Browse hardware, check out with Midtrans, and track orders. An admin dashboard handles product and order management.
+
+`Ionic` · `Vue` · `TypeScript` · `Firebase`
+
+[Try the demo](https://computers-ecommerce.web.app) · [Source code](https://github.com/erickwinz30/computers-ecommerce-ionic)
+
+### GagasKit
+
+<img src="assets/project-gallery/gagaskit.webp" alt="GagasKit workspace showing the DocuFlow demo project" width="480">
+
+An AI-assisted workspace that turns an idea into product requirements, architecture, and starter code, with human approval at each stage.
+
+`Go` · `React` · `TypeScript` · `PostgreSQL` · `Redis`
+
+**Private repository** · [Watch the walkthrough](https://erickwinz30.github.io/assets/img/portfolio/gagaskit/docuflow.mp4)
+
+### SE Learning (Engineering Learning Hub)
+
+<img src="assets/project-gallery/se-learning.webp" alt="SE Learning dashboard showing Lesson 3 Memory Address and Pointer, learning progress metrics, recall prompts, and skill baseline" width="480">
+
+*Dashboard shown with sample data.*
+
+An offline learning hub for Linux with hands-on Go labs, automated feedback, and a dashboard that tracks progress locally.
+
+`Go` · `React` · `SQLite`
+
+**Private repository**
